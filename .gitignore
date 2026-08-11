@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Expo / React Native Web build outputs
+.expo/
+dist/
+web-build/
+*.expo-shared/
+
+# Environment keys (NEVER commit real .env files)
+.env
+.env.local
+.env.production
+*.env
+
+# System & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
